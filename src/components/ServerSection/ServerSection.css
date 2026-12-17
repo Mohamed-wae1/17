@@ -1,0 +1,33 @@
+.ServerSection .SupportSection {
+  flex-direction: row;
+  padding: 9rem 12rem;
+  gap: 40px;
+  justify-items: flex-start;
+}
+
+.ServerSection .SupportSection img {
+  max-width: 40%;
+}
+.ServerSection .SupportSection h2{
+    font-size: 40px;
+    line-height: 1.4;
+}
+.ServerSection .SupportSection p{
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+@media (max-width:991px) {
+  .ServerSection .SupportSection {
+  flex-direction:column;
+}
+.ServerSection .SupportSection img {
+  max-width: 100%;
+  max-width: 500px;
+}
+
+}
+
+
+
+

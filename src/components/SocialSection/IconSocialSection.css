@@ -1,0 +1,23 @@
+.colmSocial{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.rowIcon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.colmSocial img{
+    width: 40px;
+    text-align: center;
+}
+.colmSocial h2{
+    color: black;
+    font-size: 20px;
+}
+.colmSocial p {
+    font-size: 20px;
+    color: rgb(255, 119, 0);
+}
+

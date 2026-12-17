@@ -1,0 +1,61 @@
+.OsSetup {
+  background: #f7f6f3;
+  padding: 80px 20px;
+}
+.OsBox {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+.OsTitle {
+  font-size: 40px;
+  font-weight: 700;
+  color: #1f1f26;
+  margin-bottom: 16px;
+  white-space: nowrap;
+}
+.OsText {
+  font-size: 17px;
+  color: #3b3b45;
+  max-width: 800px;
+  margin: 0 auto 60px;
+  line-height: 1.7;
+}
+.OsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 30px;
+}
+.OsItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.OsItem img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.OsItem span {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f1f26;
+}
+
+@media (max-width: 900px) {
+  .OsSetup { padding: 60px 20px; }
+  .OsTitle { font-size: 36px; }
+  .OsText { font-size: 16px; }
+  .OsGrid { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+}
+
+@media (max-width: 560px) {
+  .OsSetup { padding: 48px 16px; }
+  .OsTitle { font-size: 28px; }
+  .OsText { font-size: 14px; margin-bottom: 40px; }
+  .OsGrid { grid-template-columns: 1fr; gap: 28px; }
+  .OsItem { justify-content: flex-start; padding-left: 20%; }
+  .OsItem img { width: 40px; height: 40px; }
+  .OsItem span { font-size: 19px; }
+}

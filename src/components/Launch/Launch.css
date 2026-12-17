@@ -1,0 +1,85 @@
+.Launch {
+  background: #f1ebe2;
+  padding: 100px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.LaunchBox {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.LaunchTitle {
+  font-size: 46px;
+  font-weight: 700;
+  color: #1f1f26;
+  margin-bottom: 20px;
+  white-space: nowrap;
+}
+.LaunchText {
+  font-size: 17px;
+  line-height: 2;
+  color: #3b3b45;
+  margin-bottom: 50px;
+}
+
+.LaunchForm {
+  display: flex;
+  align-items: flex-end;
+  gap: 30px;
+}
+.LaunchField {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.LaunchField label {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f1f26;
+}
+.LaunchField input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid #1f1f26;
+  padding: 16px 15px;
+  font-family: inherit;
+  font-size: 17px;
+  color: #1f1f26;
+  outline: none;
+}
+.LaunchField input:focus {
+  border-bottom-color: #e5802f;
+}
+.LaunchButton {
+  background: #e5802f;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 20px 60px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.LaunchButton:hover {
+  background: #c96d22;
+}
+
+@media (max-width: 900px) {
+  .Launch { padding: 70px 20px; }
+  .LaunchTitle { font-size: 36px; }
+  .LaunchText { font-size: 16px; }
+  .LaunchForm { flex-direction: column; align-items: stretch; gap: 20px; }
+  .LaunchButton { padding: 18px; }
+}
+
+@media (max-width: 560px) {
+  .Launch { padding: 50px 16px; }
+  .LaunchTitle { font-size: 28px; }
+  .LaunchText { font-size: 14px; margin-bottom: 30px; }
+  .LaunchField { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .LaunchField input { width: 100%; }
+}

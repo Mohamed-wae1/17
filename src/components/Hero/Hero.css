@@ -1,0 +1,123 @@
+section{
+    background: rgb(52, 52, 208);
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+    padding: 10rem 4rem;
+    font-family: sans-serif;
+}
+.contentSection{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 30px;
+}
+.headerContent{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.headerContent img{
+    width: 25px;
+}
+.headerContent p{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+.headerContent span{
+    color: rgb(255, 119, 0) ;
+    font-size: 20px;
+    font-weight: bold;
+}
+h2{
+    color:white ;
+    font-size: 70px;
+    font-weight: bolder;
+    max-width: 450px;
+
+}
+.midContent{
+    color:white ;
+    font-size: 20px;
+    margin-left: 0;
+}
+.spanMidContent{
+     border-bottom:2px solid white
+}
+
+.spanMidContent:hover{
+    border-bottom:2px solid rgb(255, 119, 0) ;
+}
+.bottomContent{
+    display: flex;
+    gap: 50px;
+}
+.bottomContent button {
+ padding: 10px 25px;
+ font-size: 20px;
+ color: white;
+ background-color: rgb(255, 119, 0);
+ border: none;
+ border-radius: 12px;
+}
+.bottomContent button:hover{
+    background-color: white;
+    color: black;
+}
+
+.colBottomContent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.colBottomContent p{
+  font-size: 20px ;  
+  color: white;
+}
+.colBottomContent span {
+color: rgb(255, 119, 0);
+font-size: 20px;
+}
+@media (max-width:1700px) {
+section{
+    padding:8rem;
+}
+}
+@media (max-width:1200px) {
+section{
+    padding:8rem;
+}
+}
+@media (max-width:991px) {
+    section{
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 4rem;
+    }
+   section img{
+    width: 100%;
+ }
+ .bottomContent{
+    gap: 7rem;
+}
+
+}
+
+@media (max-width:767px) {
+
+section{
+    padding:4rem;
+}
+h2{font-size: 40px;
+    max-width: 300px;
+}
+     .bottomContent{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+     }
+}
+
+
+

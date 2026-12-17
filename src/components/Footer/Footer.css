@@ -1,0 +1,104 @@
+.Footer {
+  background: #3560d5;
+  padding: 0 20px 70px;
+  color: #fff;
+}
+.FooterBox {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.FooterContacts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 50px 0 40px;
+}
+.FooterContact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.FooterContact svg {
+  width: 44px;
+  height: 44px;
+  fill: #fff;
+}
+.FooterContact span {
+  font-size: 16px;
+}
+
+.FooterLine {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.6);
+  margin-bottom: 50px;
+}
+
+.FooterMain {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 50px;
+}
+.FooterAbout img {
+  height: 60px;
+  display: block;
+  margin-bottom: 20px;
+}
+.FooterAbout h3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 30px;
+}
+.FooterAbout p {
+  font-size: 15px;
+}
+.FooterAbout a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid #fff;
+}
+
+.FooterColumn h4 {
+  font-size: 20px;
+  font-weight: 700;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  margin-bottom: 20px;
+}
+.FooterColumn ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.FooterColumn li {
+  margin-bottom: 14px;
+}
+.FooterColumn a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  transition: opacity 0.2s;
+}
+.FooterColumn a:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .FooterContacts { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+  .FooterMain { grid-template-columns: 1fr 1fr; gap: 40px 30px; }
+  .FooterAbout { grid-column: 1 / -1; }
+  .FooterAbout h3 { font-size: 22px; }
+}
+
+@media (max-width: 560px) {
+  .Footer { padding: 0 16px 50px; }
+  .FooterContacts { padding: 40px 0 30px; }
+  .FooterContact svg { width: 38px; height: 38px; }
+  .FooterContact span { font-size: 14px; }
+  .FooterMain { grid-template-columns: 1fr; }
+  .FooterAbout h3 { font-size: 19px; }
+  .FooterColumn a { font-size: 16px; }
+}

@@ -1,0 +1,26 @@
+.FeaturesSection{
+    display: grid;
+    grid-template-columns: repeat(3 ,2fr);
+    gap: 80px;
+    background-color: rgb(250, 241, 229);
+    margin: 0 auto;
+    padding: 8rem 12rem;
+    justify-items: center;
+    font-family: sans-serif;
+}
+@media (max-width:991px) {
+.FeaturesSection{
+display: grid;
+    grid-template-columns: repeat(2,3fr);
+gap: 100px;
+    
+}}
+
+@media (max-width:767px) {
+.FeaturesSection{
+display: grid;
+    grid-template-columns: repeat(1 ,4fr);
+gap: 50px;
+    
+}}
+ 

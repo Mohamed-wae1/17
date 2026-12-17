@@ -1,0 +1,29 @@
+.SocialSection{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 6rem;
+    justify-items: center;
+    position: relative;
+    
+}
+.SocialSection::before{
+    content: "";
+    position: absolute;
+    border-top: 2px solid rgb(255, 119, 0);
+    width: 80%;
+}
+
+@media (max-width:991px) {
+.SocialSection{
+      grid-template-columns: repeat(2,2fr);
+      gap: 40px;
+}
+
+}
+@media (max-width:991px){
+    .SocialSection{
+      grid-template-columns: repeat(1,4fr);
+      gap: 50px;
+}
+}

@@ -1,0 +1,95 @@
+.Faq {
+  background: #f7f6f3;
+  padding: 80px 20px;
+}
+.FaqBox {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+.FaqTitle {
+  font-size: 46px;
+  font-weight: 700;
+  color: #1f1f26;
+  margin-bottom: 40px;
+  white-space: nowrap;
+}
+.FaqImage {
+  width: 100%;
+  max-width: 620px;
+  display: block;
+  margin: 0 auto 30px;
+}
+.FaqText {
+  font-size: 15px;
+  color: #1f1f26;
+  line-height: 1.7;
+  margin-bottom: 50px;
+}
+.FaqText a {
+  color: #d9783a;
+  text-decoration: none;
+}
+
+.FaqList {
+  text-align: left;
+}
+.FaqItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 36px 20px;
+  border-bottom: 1px solid #c9c9d1;
+  cursor: pointer;
+}
+.FaqQuestion {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f1f26;
+  transition: color 0.2s;
+}
+.FaqItem:hover .FaqQuestion {
+  color: #2d3a9c;
+}
+
+.FaqArrow {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #8e92d6;
+  position: relative;
+  transition: background 0.2s;
+}
+.FaqArrow::after {
+  content: "";
+  position: absolute;
+  top: 13px;
+  left: 15px;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(45deg);
+}
+.FaqItem:hover .FaqArrow {
+  background: #4a4fc4;
+}
+
+@media (max-width: 900px) {
+  .Faq { padding: 60px 20px; }
+  .FaqTitle { font-size: 36px; }
+  .FaqItem { padding: 28px 10px; }
+  .FaqQuestion { font-size: 17px; }
+}
+
+@media (max-width: 560px) {
+  .Faq { padding: 48px 16px; }
+  .FaqTitle { font-size: 28px; margin-bottom: 30px; }
+  .FaqText { font-size: 13px; margin-bottom: 30px; }
+  .FaqItem { padding: 22px 0; }
+  .FaqQuestion { font-size: 15px; }
+  .FaqArrow { width: 34px; height: 34px; }
+  .FaqArrow::after { top: 10px; left: 12px; }
+}

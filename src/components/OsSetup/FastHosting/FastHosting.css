@@ -1,0 +1,77 @@
+.FastHosting {
+  background: #0a3fd6;
+  padding: 80px 20px;
+}
+.FastBox {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.FastImage {
+  flex: 1;
+}
+.FastImage img {
+  width: 100%;
+  display: block;
+}
+.FastContent {
+  flex: 1;
+  color: #fff;
+}
+.FastTitle {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.FastText {
+  font-size: 17px;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+.FastText a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid #fff;
+}
+.FastLine {
+  height: 2px;
+  background: #e07b39;
+  margin-bottom: 30px;
+}
+.FastStats {
+  display: flex;
+  gap: 60px;
+}
+.FastStat h3 {
+  font-size: 48px;
+  color: #e07b39;
+  margin-bottom: 8px;
+}
+.FastStat h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.FastStat p {
+  font-size: 14px;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .FastHosting { padding: 60px 20px; }
+  .FastBox { flex-direction: column; gap: 40px; }
+  .FastTitle { font-size: 36px; }
+  .FastText { font-size: 16px; }
+}
+
+@media (max-width: 560px) {
+  .FastHosting { padding: 48px 16px; }
+  .FastTitle { font-size: 28px; }
+  .FastText { font-size: 14px; }
+  .FastStats { gap: 30px; }
+  .FastStat h3 { font-size: 36px; }
+  .FastStat h4 { font-size: 16px; }
+}

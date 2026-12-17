@@ -1,0 +1,58 @@
+.SupportSection{
+    padding:15rem; 
+    background-color: white;
+    display: flex;
+    align-items: center;
+    font-family: sans-serif;
+}
+.contentSupport{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+}
+.contentSupport h2
+{
+    font-size: 50px;
+    color: black;
+    
+}
+.contentSupport p
+{
+   font-size: 18px; 
+   line-height: 1.9;
+}
+.SpanContentSupport{
+    border-bottom: 2px solid black;
+}
+.SpanContentSupport:hover{
+    border-bottom: 2px solid  rgb(255, 119, 0) ;
+}
+.contentSupport button{
+    align-self: self-start;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    background-color: rgb(255, 119, 0) ;
+    font-size: 20px;
+    font-weight: bold;
+}
+.contentSupport button:hover{
+    background-color: blue;
+}
+
+@media (max-width:767px) {
+.SupportSection{
+    padding:9rem; 
+
+}
+.contentSupport h2
+{
+    font-size: 50px;
+    white-space: nowrap;
+    color: black;
+}
+
+    
+}

@@ -1,0 +1,27 @@
+.PriceCardSection{
+    padding: 6rem 12rem;
+    background-color: antiquewhite;
+    font-family: sans-serif;
+}
+.PriceCardSection h3{
+    text-align: center;
+    color: black;
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+.CardsGrid{
+       display: grid;
+       grid-template-columns: repeat(3,1fr);
+       justify-items: center;
+       gap: 20px;
+       
+
+}
+@media (max-width:900px) {
+ .CardsGrid{
+  display: grid;
+       grid-template-columns: 1fr;
+       justify-items: center;
+       gap: 20px;
+}   
+}
